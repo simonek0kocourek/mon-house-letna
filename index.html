@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="cs" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon House Asijská Restaurace | Letná, Praha 7</title>
+  <meta name="description" content="Mon House Asijská Restaurace na Letenském náměstí, Praha 7. Křehká kachna, Kung-pao, Bento menu a čerstvé sushi. Hodnocení 4,9 ★." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            ink: '#171A1E',
+            crimson: '#B02E26',
+            gold: '#C79948',
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ivory text-ink font-sans antialiased selection:bg-crimson selection:text-white">
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur border-b border-ink/10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <span class="w-9 h-9 rounded-full bg-crimson text-ivory flex items-center justify-center font-serif font-bold text-lg shrink-0">M</span>
+        <div class="truncate">
+          <div class="font-serif font-bold text-xl leading-none tracking-tight text-ink truncate">Mon House</div>
+          <div class="text-[11px] uppercase tracking-widest text-ink/60 font-medium" data-i18n="subtitle">Letná · Praha 7</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-ink/80">
+        <a href="#o-nas" class="hover:text-crimson transition" data-i18n="navAbout">O restauraci</a>
+        <a href="#menu" class="hover:text-crimson transition" data-i18n="navMenu">Jídelní lístek</a>
+        <a href="#kontakt" class="hover:text-crimson transition" data-i18n="navContact">Kde nás najdete</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="langToggle" onclick="toggleLang()" class="px-2.5 py-1.5 rounded-lg border border-ink/15 text-xs font-semibold tracking-wide hover:border-crimson transition">
+          EN
+        </button>
+        <a href="tel:+420608258099" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-crimson text-white text-xs sm:text-sm font-semibold hover:bg-crimson/90 transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span class="hidden sm:inline">+420 608 258 099</span>
+          <span class="sm:hidden" data-i18n="callShort">Zavolat</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="pt-8 pb-12 sm:py-16 border-b border-ink/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-full bg-gold/15 text-ink border border-gold/30">
+            <span class="text-crimson">★ 4,9</span>
+            <span data-i18n="reviews">(989 hodnocení na Google)</span>
+            <span>·</span>
+            <span data-i18n="delivery">Wolt · Foodora · Bolt Food</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.06] text-ink" data-i18n="heroTitle">
+            Poctivá asijská kuchyně přímo na Letenském náměstí
+          </h1>
+
+          <p class="text-base sm:text-lg text-ink/75 leading-relaxed max-w-xl" data-i18n="heroDesc">
+            Křehké a voňavé kuře, kachna teriyaki, hovězí Gan bian i poctivé Bento boxy a čerstvé sushi. Připravujeme denně z čerstvých surovin s láskou k asijské tradici.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-crimson text-white font-semibold text-sm hover:bg-crimson/90 transition shadow-sm" data-i18n="ctaMenu">
+              Prohlédnout jídelní lístek
+            </a>
+            <a href="tel:+420608258099" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-ink/20 bg-white text-ink font-semibold text-sm hover:border-crimson transition" data-i18n="ctaCall">
+              Rezervace & objednávky: 608 258 099
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-3 text-xs text-ink/75">
+            <div class="p-3 rounded-xl bg-white border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="hoursLabel">Otevírací doba</div>
+              <div data-i18n="hoursVal">Po–Pá & Ne 11:00–21:00</div>
+              <div class="text-crimson font-medium" data-i18n="hoursClosed">Sobota zavřeno</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="addrLabel">Adresa</div>
+              <div>Letenské náměstí 76/3</div>
+              <div>170 00 Praha 7</div>
+            </div>
+            <div class="col-span-2 sm:col-span-1 p-3 rounded-xl bg-white border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="specialtyLabel">Specialita podniku</div>
+              <div data-i18n="specialtyVal">Bento menu, Kachna & M1 kuře</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Photo Placeholder -->
+        <div class="md:col-span-5">
+          <div class="aspect-[16/10] sm:aspect-[4/3] rounded-2xl bg-gradient-to-br from-ink/5 via-gold/10 to-crimson/10 border-2 border-dashed border-ink/20 flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-12 h-12 rounded-full bg-white/90 border border-ink/10 flex items-center justify-center mb-3 shadow-sm">
+              <svg class="w-6 h-6 text-crimson" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <p class="font-serif font-bold text-lg text-ink" data-i18n="photoTitle">Prostor pro Vaši reálnou fotografii</p>
+            <p class="text-xs text-ink/60 mt-1 max-w-xs" data-i18n="photoSub">Sem doplníme autentický snímek Vašeho interiéru a talířů přímo z Mon House.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story / Features -->
+    <section id="o-nas" class="py-12 border-b border-ink/10 bg-white/60">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid sm:grid-cols-3 gap-5">
+        <div class="p-5 rounded-2xl bg-ivory border border-ink/10">
+          <div class="text-xs font-bold uppercase tracking-wider text-crimson mb-1.5" data-i18n="f1Tag">Čerstvé suroviny</div>
+          <h3 class="font-serif font-bold text-xl mb-1.5" data-i18n="f1Title">Východoasijská fúze</h3>
+          <p class="text-sm text-ink/75" data-i18n="f1Desc">Spojujeme oblíbené recepty čínské, mongolské a japonské kuchyně v rychlé a poctivé podobě.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-ivory border border-ink/10">
+          <div class="text-xs font-bold uppercase tracking-wider text-crimson mb-1.5" data-i18n="f2Tag">Bento & Sushi</div>
+          <h3 class="font-serif font-bold text-xl mb-1.5" data-i18n="f2Title">Kompletní Bento boxy</h3>
+          <p class="text-sm text-ink/75" data-i18n="f2Desc">Hlavní chod, maki sushi a jarní závitky v jedné vyvážené kombinaci pro oběd i večeři.</p>
+        </div>
+        <div class="p-5 rounded-2xl bg-ivory border border-ink/10">
+          <div class="text-xs font-bold uppercase tracking-wider text-crimson mb-1.5" data-i18n="f3Tag">Na místě i s sebou</div>
+          <h3 class="font-serif font-bold text-xl mb-1.5" data-i18n="f3Title">Rozvoz po Praze</h3>
+          <p class="text-sm text-ink/75" data-i18n="f3Desc">Stavte se přímo na Letenském náměstí nebo objednejte pohodlně přes Wolt, Foodora či Bolt Food.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu -->
+    <section id="menu" class="py-14">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-crimson" data-i18n="menuEyebrow">Výběr z nabídky</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mt-1" data-i18n="menuTitle">Jídelní lístek</h2>
+          </div>
+          <p class="text-xs text-ink/60" data-i18n="menuNote">Orientační ceny dle aktuální nabídky v restauraci</p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2 mb-7" role="tablist">
+          <button onclick="showTab('hlavni')" id="tab-hlavni" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-crimson text-white transition" data-i18n="tabMain">
+            Hlavní jídla & Nudle
+          </button>
+          <button onclick="showTab('bento')" id="tab-bento" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white border border-ink/15 text-ink hover:border-crimson transition" data-i18n="tabBento">
+            Bento Menu & Sushi
+          </button>
+          <button onclick="showTab('predkrmy')" id="tab-predkrmy" class="menu-tab px-4 py-2 rounded-full text-sm font-semibold bg-white border border-ink/15 text-ink hover:border-crimson transition" data-i18n="tabStarters">
+            Předkrmy & Polévky
+          </button>
+        </div>
+
+        <!-- Tab: Hlavni -->
+        <div id="panel-hlavni" class="menu-panel grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mNoodles">Smažené vaječné / rýžové nudle</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mNoodlesD">Se zeleninou a masem dle výběru</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~199 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mKungpao">Kuřecí Kung-pao s rýží</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mKungpaoD">Klasika s arašídy, zeleninou a lehce pikantní omáčkou</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~209 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mM1">M1 Křehké a voňavé kuře s rýží</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mM1D">Oblíbený bestseller do křupava opečený</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~219 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mM65">M65 Kuřecí stehno medovo-teriyaki</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mM65D">Šťavnaté kuřecí v jemné medové glazuře s rýží</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~229 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mBeef">Hovězí Gan bian</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mBeefD">Pikantnější restované hovězí se zeleninou a rýží</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~259 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="mDuck">Voňavá kachna / Kachna teriyaki</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="mDuckD">Křupavá kachní prsa s rýží a zeleninou</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~269 Kč</span>
+          </div>
+        </div>
+
+        <!-- Tab: Bento & Sushi -->
+        <div id="panel-bento" class="menu-panel hidden grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="bChicken">Bento Pekingské kuře / Kung-pao / Tofu</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="bDesc">Hlavní chod + maki sushi + jarní závitky + rýže</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~330 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="bDuck">Bento Voňavá kachna / Hovězí po thajsku</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="bDesc2">Kompletní Bento krabička s maki sushi a závitky</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">350–365 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="sSalmon">Maki losos</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="sSalmonD">Čerstvé rolky s lososem, rýže, řasa nori, wasabi & zázvor</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~110 Kč</span>
+          </div>
+        </div>
+
+        <!-- Tab: Predkrmy -->
+        <div id="panel-predkrmy" class="menu-panel hidden grid sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="pSoup">Pikantní sladkokyselá polévka</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="pSoupD">Tradiční teplá polévka se zeleninou a vejcem</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~69 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="pMini">Mini zeleninové závitky (6 ks)</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="pMiniD">Křupavé závitky se sladkokyselou omáčkou</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~95 Kč</span>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-ink/10 flex justify-between items-start gap-4">
+            <div>
+              <h3 class="font-semibold text-base text-ink" data-i18n="pSpring">Jarní závitky (2 ks)</h3>
+              <p class="text-xs text-ink/65 mt-0.5" data-i18n="pSpringD">Větší smažené závitky s náplní</p>
+            </div>
+            <span class="font-bold text-crimson whitespace-nowrap">~125 Kč</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Map -->
+    <section id="kontakt" class="py-14 bg-white border-t border-ink/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-5 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-crimson" data-i18n="cEyebrow">Navštivte nás</span>
+            <h2 class="font-serif text-3xl font-bold text-ink mt-1">Mon House Asijská Restaurace</h2>
+          </div>
+
+          <div class="space-y-3 text-sm text-ink/80">
+            <div class="p-4 rounded-xl bg-ivory border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="cAddr">Adresa</div>
+              <div>Letenské náměstí 76/3, 170 00 Praha 7 – Bubeneč</div>
+            </div>
+            <div class="p-4 rounded-xl bg-ivory border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="cHours">Otevírací doba</div>
+              <div data-i18n="cHours1">Pondělí – Pátek: 11:00 – 21:00</div>
+              <div data-i18n="cHours2">Neděle: 11:00 – 21:00</div>
+              <div class="text-crimson font-medium" data-i18n="cHours3">Sobota: zavřeno</div>
+            </div>
+            <div class="p-4 rounded-xl bg-ivory border border-ink/10">
+              <div class="font-semibold text-ink" data-i18n="cPhone">Telefon</div>
+              <a href="tel:+420608258099" class="text-crimson font-bold text-base hover:underline">+420 608 258 099</a>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?q=Letenské+náměstí+76/3,+170+00+Praha+7" target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-ink text-white text-sm font-semibold hover:bg-ink/90 transition" data-i18n="openMap">
+            Otevřít v Google Mapách
+          </a>
+        </div>
+
+        <div class="md:col-span-7">
+          <div class="rounded-2xl overflow-hidden border border-ink/15 shadow-sm h-72 sm:h-96 bg-ivory">
+            <iframe
+              title="Mapa Mon House Letná"
+              src="https://www.google.com/maps?q=Letensk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+76/3,+Praha+7&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-ivory/80 pt-8 pb-24 sm:py-10 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-center sm:text-left">
+      <div>© Mon House Asijská Restaurace · Letenské náměstí 76/3, Praha 7</div>
+      <div class="text-ivory/50" data-i18n="footerNote">Ukázkový návrh webu · Fotografie budou nahrazeny reálnými snímky podniku</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <div class="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-ivory/95 backdrop-blur border-t border-ink/15 px-4 py-2.5 flex gap-2.5">
+    <a href="tel:+420608258099" class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-crimson text-white font-semibold text-sm shadow-sm">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+      <span data-i18n="mobCall">Zavolat</span>
+    </a>
+    <a href="https://maps.google.com/?q=Letenské+náměstí+76/3,+170+00+Praha+7" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-ink text-white font-semibold text-sm">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      <span data-i18n="mobMap">Mapa</span>
+    </a>
+  </div>
+
+  <script>
+    function showTab(name) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + name).classList.remove('hidden');
+      document.querySelectorAll('.menu-tab').forEach(btn => {
+        btn.classList.remove('bg-crimson', 'text-white');
+        btn.classList.add('bg-white', 'border', 'border-ink/15', 'text-ink');
+      });
+      const active = document.getElementById('tab-' + name);
+      active.classList.add('bg-crimson', 'text-white');
+      active.classList.remove('bg-white', 'border', 'border-ink/15', 'text-ink');
+    }
+
+    const dict = {
+      en: {
+        subtitle: "Letná · Prague 7",
+        navAbout: "About",
+        navMenu: "Menu",
+        navContact: "Location",
+        callShort: "Call",
+        reviews: "(989 Google reviews)",
+        delivery: "Wolt · Foodora · Bolt Food",
+        heroTitle: "Honest Asian cuisine right on Letenské náměstí",
+        heroDesc: "Crispy fragrant chicken, teriyaki duck, beef Gan bian, complete Bento boxes and fresh sushi. Cooked daily from fresh ingredients.",
+        ctaMenu: "Explore the Menu",
+        ctaCall: "Order & Info: 608 258 099",
+        hoursLabel: "Opening Hours",
+        hoursVal: "Mon–Fri & Sun 11:00–21:00",
+        hoursClosed: "Saturday closed",
+        addrLabel: "Address",
+        specialtyLabel: "House Specialties",
+        specialtyVal: "Bento Boxes, Crispy Duck & M1 Chicken",
+        photoTitle: "Space for your real photo",
+        photoSub: "We will place authentic photos of Mon House interior and signature dishes here.",
+        f1Tag: "Fresh Ingredients",
+        f1Title: "East Asian Fusion",
+        f1Desc: "Combining favorite Chinese, Mongolian and Japanese recipes cooked fresh to order.",
+        f2Tag: "Bento & Sushi",
+        f2Title: "Complete Bento Boxes",
+        f2Desc: "Main course, maki sushi and spring rolls in one balanced box for lunch or dinner.",
+        f3Tag: "Dine-in & Delivery",
+        f3Title: "Across Prague",
+        f3Desc: "Visit us on Letenské náměstí or order via Wolt, Foodora and Bolt Food.",
+        menuEyebrow: "Selected Favorites",
+        menuTitle: "Menu",
+        menuNote: "Indicative prices according to current restaurant offer",
+        tabMain: "Mains & Noodles",
+        tabBento: "Bento & Sushi",
+        tabStarters: "Starters & Soups",
+        mNoodles: "Fried egg or rice noodles",
+        mNoodlesD: "With vegetables and meat of your choice",
+        mKungpao: "Kung Pao Chicken with rice",
+        mKungpaoD: "Classic with peanuts, vegetables and mild spicy sauce",
+        mM1: "M1 Crispy & Fragrant Chicken with rice",
+        mM1D: "House bestseller cooked golden and crispy",
+        mM65: "M65 Honey-Teriyaki Chicken Thigh",
+        mM65D: "Juicy chicken in sweet honey glaze with rice",
+        mBeef: "Beef Gan bian",
+        mBeefD: "Spicier stir-fried beef with vegetables and rice",
+        mDuck: "Fragrant Crispy Duck / Teriyaki Duck",
+        mDuckD: "Crispy duck breast served with rice and vegetables",
+        bChicken: "Bento Peking Chicken / Kung Pao / Tofu",
+        bDesc: "Main dish + maki sushi + spring rolls + rice",
+        bDuck: "Bento Crispy Duck / Thai Beef",
+        bDesc2: "Complete Bento box with maki sushi and rolls",
+        sSalmon: "Salmon Maki",
+        sSalmonD: "Fresh salmon rolls, rice, nori, wasabi & ginger",
+        pSoup: "Hot & Sour Soup",
+        pSoupD: "Traditional warm soup with vegetables and egg",
+        pMini: "Mini Vegetable Spring Rolls (6 pcs)",
+        pMiniD: "Crispy rolls served with sweet & sour dip",
+        pSpring: "Large Spring Rolls (2 pcs)",
+        pSpringD: "Golden crispy filled spring rolls",
+        cEyebrow: "Visit Us",
+        cAddr: "Address",
+        cHours: "Opening Hours",
+        cHours1: "Monday – Friday: 11:00 – 21:00",
+        cHours2: "Sunday: 11:00 – 21:00",
+        cHours3: "Saturday: Closed",
+        cPhone: "Phone",
+        openMap: "Open in Google Maps",
+        footerNote: "Website preview · Placeholder frames ready for real business photos",
+        mobCall: "Call",
+        mobMap: "Map"
+      }
+    };
+
+    const csDefaults = {};
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      csDefaults[el.dataset.i18n] = el.textContent.trim();
+    });
+    let currentLang = 'cs';
+
+    function toggleLang() {
+      currentLang = currentLang === 'cs' ? 'en' : 'cs';
+      document.getElementById('langToggle').textContent = currentLang === 'cs' ? 'EN' : 'CZ';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        el.textContent = currentLang === 'cs' ? csDefaults[key] : (dict.en[key] || csDefaults[key]);
+      });
+    }
+  </script>
+</body>
+</html>
